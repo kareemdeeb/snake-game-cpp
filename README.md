@@ -1,18 +1,29 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/hPg6U8MY)
-# COE2SH4-PPA3Template
-Project Preparation Activity 3
+# Snake Game (C++)
 
-You must watch the briefing video and read through the manual to engage in the development activities.
+This project is a recreation of the classic **Snake game**, implemented in **C++** as part of a university programming assignment. The game demonstrates core concepts in **object-oriented programming, data structures, and game logic design**.
 
+## Features
 
-Section: [L04]
+- Classic snake gameplay
+- Real-time keyboard controls
+- Dynamic snake growth when food is consumed
+- Collision detection with walls and the snake's body
+- Score tracking
+- Modular object-oriented design
 
-MacID: [deeba1]
+## Concepts Demonstrated
 
-StudentID: [400563487]
+This project was built to practice key programming concepts:
 
-Section: [L02]
+- Object-Oriented Programming (OOP)
+- Data Structures (queues / linked lists / arrays depending on implementation)
+- Game loop design
+- Input handling
+- Collision detection
+- Memory management
 
-MacID: [hijjawif]
+## Technologies Used
 
-StudentID: [400567166]
+- **C++**
+- Standard Template Library (STL)
+- Terminal / console rendering
